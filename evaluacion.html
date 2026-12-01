@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cuestionario interactivo de autoevaluación de 5 preguntas sobre Jerusalén, capital de Israel.">
+  <title>Jerusalén, Israel | Autoevaluación</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor-nav">
+      <div class="marca">
+        <h1>Jerusalén · יְרוּשָׁלַיִם</h1>
+        <p class="subtitulo">Autoevaluación Interactiva de Conocimientos</p>
+      </div>
+      <nav aria-label="Navegación principal del blog">
+        <ul class="menu-nav">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="evaluacion.html" class="activo" aria-current="page">Evaluación</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor-principal">
+    <section class="caja-quiz" aria-labelledby="titulo-quiz">
+      <h2 id="titulo-quiz">Cuestionario sobre Jerusalén, Israel</h2>
+      <p class="intro-seccion">
+        Responde las siguientes 5 preguntas de opción múltiple basadas en los datos del blog. Al finalizar, presiona <strong>Calificar Evaluación</strong> para obtener tu puntaje inmediato.
+      </p>
+
+      <form id="form-evaluacion" novalidate>
+        <fieldset class="pregunta-grupo" id="grupo-p1">
+          <legend>1. ¿Cuál es la moneda oficial utilizada en Jerusalén y en todo Israel?</legend>
+          <label><input type="radio" name="p1" value="a"> Dinar jordano (JOD)</label>
+          <label><input type="radio" name="p1" value="b"> Nuevo shéquel israelí (ILS)</label>
+          <label><input type="radio" name="p1" value="c"> Lira israelí antigua (ILP)</label>
+          <p class="feedback-pregunta" id="fb-p1" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset class="pregunta-grupo" id="grupo-p2">
+          <legend>2. ¿Cuál es el dominio de nivel superior geográfico (ccTLD) asignado a Israel?</legend>
+          <label><input type="radio" name="p2" value="a"> .is</label>
+          <label><input type="radio" name="p2" value="b"> .jr</label>
+          <label><input type="radio" name="p2" value="c"> .il</label>
+          <p class="feedback-pregunta" id="fb-p2" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset class="pregunta-grupo" id="grupo-p3">
+          <legend>3. ¿En qué formación geográfica se ubica Jerusalén?</legend>
+          <label><input type="radio" name="p3" value="a"> En los montes de Judea, entre el mar Mediterráneo y el mar Muerto</label>
+          <label><input type="radio" name="p3" value="b"> En la llanura costera norte junto al mar de Galilea</label>
+          <label><input type="radio" name="p3" value="c"> En el extremo sur del desierto del Néguev junto al mar Rojo</label>
+          <p class="feedback-pregunta" id="fb-p3" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset class="pregunta-grupo" id="grupo-p4">
+          <legend>4. ¿Qué huso horario estándar rige en Jerusalén?</legend>
+          <label><input type="radio" name="p4" value="a"> UTC+0 (GMT)</label>
+          <label><input type="radio" name="p4" value="b"> UTC+2 (Hora Estándar de Israel)</label>
+          <label><input type="radio" name="p4" value="c"> UTC+4 (Hora del Golfo)</label>
+          <p class="feedback-pregunta" id="fb-p4" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset class="pregunta-grupo" id="grupo-p5">
+          <legend>5. ¿En cuántos barrios tradicionales se divide históricamente la Ciudad Vieja de Jerusalén?</legend>
+          <label><input type="radio" name="p5" value="a"> En cuatro barrios (judío, musulmán, cristiano y armenio)</label>
+          <label><input type="radio" name="p5" value="b"> En dos barrios (oriental y occidental)</label>
+          <label><input type="radio" name="p5" value="c"> En seis distritos romanos</label>
+          <p class="feedback-pregunta" id="fb-p5" aria-live="polite"></p>
+        </fieldset>
+
+        <div class="acciones-quiz">
+          <button type="submit" class="btn-primario">Calificar Evaluación</button>
+          <button type="button" id="btn-reiniciar" class="btn-secundario">Reiniciar Respuestas</button>
+        </div>
+      </form>
+
+      <div id="resultado-final" class="panel-resultado" role="region" aria-live="assertive" hidden></div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <p>Proyecto Frontend HTML5, CSS3 y JavaScript ES6+ · Módulo de Autoevaluación en el Cliente.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

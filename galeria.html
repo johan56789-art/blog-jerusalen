@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galería fotográfica accesible, modelos 3D interactivos y recorrido audiovisual por Jerusalén.">
+  <title>Jerusalén, Israel | Galería Multimedia</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor-nav">
+      <div class="marca">
+        <h1>Jerusalén · יְרוּשָׁלַיִם</h1>
+        <p class="subtitulo">Galería Visual, Modelos 3D y Recorrido Audiovisual</p>
+      </div>
+      <nav aria-label="Navegación principal del blog">
+        <ul class="menu-nav">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="galeria.html" class="activo" aria-current="page">Galería</a></li>
+          <li><a href="evaluacion.html">Evaluación</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor-principal">
+    <section aria-labelledby="titulo-galeria">
+      <h2 id="titulo-galeria">Monumentos y Espacios Emblemáticos</h2>
+      <p class="intro-seccion">
+        Explora los modelos 3D interactivos de los monumentos históricos y la fotografía del mercado tradicional de Jerusalén.
+      </p>
+
+      <div class="grid-galeria">
+        <figure class="item-galeria">
+          <model-viewer
+            src="3d/muro_occidental.glb"
+            alt="Modelo 3D interactivo del Muro Occidental en Jerusalén"
+            camera-controls
+            auto-rotate
+            ar
+            shadow-intensity="1">
+          </model-viewer>
+          <figcaption>
+            <strong>Muro Occidental (Kotel):</strong> Modelo 3D interactivo. Arrastra para rotar o haz zoom sobre la estructura.
+          </figcaption>
+        </figure>
+
+        <figure class="item-galeria">
+          <model-viewer
+            src="3d/torre_david.glb"
+            alt="Modelo 3D interactivo de la Torre de David en Jerusalén"
+            camera-controls
+            auto-rotate
+            ar
+            shadow-intensity="1">
+          </model-viewer>
+          <figcaption>
+            <strong>Torre de David:</strong> Modelo 3D interactivo de la ciudadela histórica junto a la Puerta de Jaffa.
+          </figcaption>
+        </figure>
+
+        <figure class="item-galeria">
+          <model-viewer
+            src="3d/puente_de_las_cuerdas.glb"
+            alt="Modelo 3D interactivo del Puente de las Cuerdas en Jerusalén"
+            camera-controls
+            auto-rotate
+            ar
+            shadow-intensity="1">
+          </model-viewer>
+          <figcaption>
+            <strong>Puente de las Cuerdas:</strong> Modelo 3D interactivo de la estructura atirantada moderna.
+          </figcaption>
+        </figure>
+
+        <figure class="item-galeria">
+          <img
+            src="img/Mercado_Mahane_Yehuda.jpg"
+            alt="Pasillo concurrido del mercado Mahane Yehuda en Jerusalén con puestos de productos locales y comercios tradicionales"
+            loading="lazy">
+          <figcaption>
+            <strong>Mercado Mahane Yehuda:</strong> Principal mercado de Jerusalén, epicentro gastronómico y cultural.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="seccion-video" aria-labelledby="titulo-video">
+      <h2 id="titulo-video">Recorrido Audiovisual en Alta Definición</h2>
+      <p>
+        Observa el video recomendado sobre Jerusalén:
+      </p>
+      <div class="contenedor-video">
+        <iframe
+          src="https://www.youtube.com/embed/665RRraY8R8"
+          title="Video sobre Jerusalén, Israel"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <p>Proyecto Frontend HTML5, CSS3 y JavaScript ES6+ · Galería Multimedia de Jerusalén.</p>
+  </footer>
+</body>
+</html>
